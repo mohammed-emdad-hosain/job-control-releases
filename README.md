@@ -1,39 +1,39 @@
 # Job Control
 
-Job Control ডেস্কটপ অ্যাপের installer আর update এই repo-র [Releases](https://github.com/mohammed-emdad-hosain/job-control-releases/releases/latest) পাতায় পাওয়া যায়। অ্যাপের source code এখানে নেই।
+Installers and updates for the Job Control desktop app are on this repository's [Releases](https://github.com/mohammed-emdad-hosain/job-control-releases/releases/latest) page. The app's source code is not here.
 
-## ডাউনলোড
+## Download
 
-Releases পাতার সবচেয়ে নতুন release থেকে নিজের কম্পিউটারের ফাইলটি নিন:
+From the newest release on the Releases page, take the file for your computer:
 
-- **Windows:** নামের শেষে `x64-setup.exe` আছে এমন ফাইল
-- **macOS** (Intel ও Apple Silicon): `.dmg`
+- **Windows:** the file whose name ends in `x64-setup.exe`
+- **macOS** (Intel and Apple Silicon): `.dmg`
 - **Linux:** `.AppImage`
 
-নতুন version এলে অ্যাপ নিজেই জানায়। প্রতিটি update sign করা থাকে। অ্যাপ signature মিলিয়ে দেখে, তারপরই update নেয়।
+The app tells you when a new version is out. Every update is signed, and the app checks the signature before it takes the update.
 
-## লাইসেন্স
+## License
 
-Job Control লাইসেন্স-ভিত্তিক অ্যাপ। প্রথম ১৪ দিন ট্রায়াল চলে। ট্রায়াল শেষে লাইসেন্স না থাকলে অ্যাপ read-only হয়ে যায়।
+Job Control needs a license. The first 14 days are a trial. When the trial ends without a license, the app becomes read-only.
 
-## ডাউনলোড ঠিক আছে কিনা দেখা
+## Check your download
 
-প্রতিটি release-এ `SHA256SUMS.txt` থাকে। ডাউনলোড করা ফাইলের SHA-256 মান সেই তালিকার মানের সাথে মিলিয়ে নিন।
+Each release has a `SHA256SUMS.txt` file. Compare the SHA-256 of the file you downloaded with the value in that list.
 
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\ফাইলের-নাম -Algorithm SHA256
+Get-FileHash .\file-name -Algorithm SHA256
 ```
 
 macOS:
 
 ```sh
-shasum -a 256 ফাইলের-নাম
+shasum -a 256 file-name
 ```
 
 Linux:
 
 ```sh
-sha256sum ফাইলের-নাম
+sha256sum file-name
 ```
